@@ -9,7 +9,7 @@ Faculty, organizers and five teams with a click-to-open tree.
 team.css, team.data.js, team.js, team.md
 
 ## How to edit
-Names, leads and members: team.data.js. Layout: team.css. Behaviour: team.js.
+Names, leads and members: team.data.js. Layout and member photo display (`object-fit: contain` on a black circle): team.css. Behaviour: team.js.
 For a lead/member photo use `{ name: "Full Name", image: "assets/images/members/full-name.jpeg" }` (or `{ name }` only to auto-load `assets/images/members/<name-slug>.jpeg`); missing images fall back to initials.
 
 ## Watch out

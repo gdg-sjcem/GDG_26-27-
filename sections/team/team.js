@@ -18,7 +18,7 @@ mount('team', `
   const slug = n => n.toLowerCase().trim().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   // Circle, name and role of one person. Shows image when provided, otherwise initials.
   // If the image fails to load, it falls back to initials.
-  const face = (n, r, img) => `<div class="av">${img ? `<img src="${img}" alt="${n}" loading="lazy" data-fallback="${initials(n)}">` : initials(n)}</div><h4>${n}</h4><p>${r}</p>`;
+  const face = (n, r, img) => `<div class="av">${img ? `<img src="${encodeURI(img)}" alt="${n}" loading="lazy" data-fallback="${initials(n)}">` : initials(n)}</div><h4>${n}</h4><p>${r}</p>`;
   // Card inside a tree. A lead/member can be a name string or { name, image }.
   // Objects without an image auto-load assets/images/members/<name-slug>.jpeg;
   // strings only show initials (keeps placeholder names from firing 404s).
