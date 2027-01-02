@@ -18,7 +18,7 @@ mount('team', `
   const slug = n => n.toLowerCase().trim().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   // Circle, name and role of one person. Shows image when provided, otherwise initials.
   // If the image fails to load, it falls back to initials.
-  const face = (n, r, img) => `<div class="av">${img ? `<img src="${img}" alt="${n}" data-fallback="${initials(n)}">` : initials(n)}</div><h4>${n}</h4><p>${r}</p>`;
+  const face = (n, r, img) => `<div class="av">${img ? `<img src="${img}" alt="${n}" loading="lazy" data-fallback="${initials(n)}">` : initials(n)}</div><h4>${n}</h4><p>${r}</p>`;
   // Card inside a tree. A lead/member can be a name string or { name, image }.
   // Objects without an image auto-load assets/images/members/<name-slug>.jpeg;
   // strings only show initials (keeps placeholder names from firing 404s).
@@ -53,7 +53,7 @@ mount('team', `
 
   // Team cards: same idea
   $('.teams').innerHTML = teams.map((t, i) => `<div class="team box" style="--bgc:${t.bg};--fg:${t.fg};--bgd:${t.bgd};view-transition-name:team${i}">
-      <button class="top" aria-expanded="false"><img src="assets/images/team-${t.name.toLowerCase()}.jpeg" alt=""><h4>${t.name}</h4></button>
+      <button class="top" aria-expanded="false"><img src="assets/images/team-${t.name.toLowerCase()}.jpeg" alt="" loading="lazy"><h4>${t.name}</h4></button>
       <div class="body" hidden><div class="tree" style="--k:${t.k}"><h3>${t.role}</h3><p>${t.about}</p>${node(t.lead, 'Team Lead')}${branch(t.members, 'Member')}</div></div></div>`).join('');
 
   // Attach fallbacks after both people rows and team trees exist
