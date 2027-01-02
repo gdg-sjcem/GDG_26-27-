@@ -21,10 +21,70 @@ const organizers = [
 // e.g. { name: "Full Name", image: "assets/images/members/full-name.jpeg" }
 // Leave image out of an object to auto-load assets/images/members/<name-slug>.jpeg
 const teams = [
-    ["CodeCraft", "Technical & Learning", "AI/Gemini, web engineering, Google technologies, workshops and mentoring.", "#4285f4", "#d9e4ff", "#08306b", "#06488f", "CodeCraft Lead", ["Member 1", "Member 2", "Member 3", "Member 4"]],
-    ["DevPulse", "Community, PR & Outreach", "Student outreach, campus communication and promotions.", "#ea4335", "#ffdad5", "#7a0c05", "#8c0a0a", "DevPulse Lead", ["Member 1", "Member 2", "Member 3", "Member 4"]],
-    ["Epicenter", "Events & Operations", "Planning, registrations, venue logistics and execution.", "#e3a300", "#ffdeaa", "#523500", "#684500", "Epicenter Lead", ["Member 1", "Member 2", "Member 3", "Member 4"]],
-    ["PixelPulse", "Design & Media", "Posters, social creatives, photography and reels.", "#34a853", "#94f7a4", "#00461b", "#005824", "PixelPulse Lead", ["Member 1", "Member 2", "Member 3", "Member 4"]],
-    ["DevLog", "Content & Documentation", "Announcements, reports, write-ups and records.", "#7b61ff", "#e6deff", "#2d0e8a", "#4a18c9", "DevLog Lead", ["Member 1", "Member 2", "Member 3", "Member 4"]]
+    [
+        "CodeCraft",
+        "Technical & Learning",
+        "AI/Gemini, web engineering, Google technologies, workshops and mentoring.",
+        "#4285f4", "#d9e4ff", "#08306b", "#06488f",
+        { name: "Rudra Jaikar", image: "assets/images/teams/codecraft/rudra-jaikar.png" },
+        [
+            { name: "" },
+            { name: "" },
+            { name: "" },
+            { name: "" }
+        ]
+    ],
+    [
+        "DevPulse",
+        "Community, PR & Outreach",
+        "Student outreach, campus communication and promotions.",
+        "#ea4335", "#ffdad5", "#7a0c05", "#8c0a0a",
+        { name: "Tanu Sharma", image: "assets/images/teams/devplus/tanu-sharma.png" },
+        [
+            { name: "" },
+            { name: "" },
+            { name: "" },
+            { name: "" }
+        ]
+    ],
+    [
+        "Epicenter",
+        "Events & Operations",
+        "Planning, registrations, venue logistics and execution.",
+        "#e3a300", "#ffdeaa", "#523500", "#684500",
+        { name: "Navyashri Channapragada", image: "assets/images/teams/epicentre/navyashri-channapragada.png" },
+        [
+            { name: "" },
+            { name: "" },
+            { name: "" },
+            { name: "" }
+        ]
+    ],
+    [
+        "PixelPulse",
+        "Design & Media",
+        "Posters, social creatives, photography and reels.",
+        "#34a853", "#94f7a4", "#00461b", "#005824",
+        { name: "Devanshu Pal", image: "assets/images/teams/pixelplus/devanshu-pal.JPG" },
+        [
+            { name: "" },
+            { name: "" },
+            { name: "" },
+            { name: "" }
+        ]
+    ],
+    [
+        "DevLog",
+        "Content & Documentation",
+        "Announcements, reports, write-ups and records.",
+        "#7b61ff", "#e6deff", "#2d0e8a", "#4a18c9",
+        { name: "Yogesh Yadav", image: "assets/images/teams/devlog/yogesh-yadav.jpeg" },
+        [
+            { name: "" },
+            { name: "" },
+            { name: "" },
+            { name: "" }
+        ]
+    ]
     // Turns each row above into an object with named fields
 ].map(([name, role, about, k, bg, fg, bgd, lead, members]) => ({ name, role, about, k, bg, fg, bgd, lead, members }));
